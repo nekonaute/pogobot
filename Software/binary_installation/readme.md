@@ -1,5 +1,8 @@
 # How to use the compiled binaries
 
+The [API v2.8 installer](install_APIv2.8/README.md) includes the bootloader,
+robot, and remote images for Pogobot v3 heads.
+
 ## Using the ice40 dev board
 
 If you have access to the ice40 dev board and the complementary pogobot board as in the Readme section " Upload an empty or faulty robot ",
